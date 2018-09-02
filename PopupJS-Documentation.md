@@ -14,7 +14,7 @@ events = {
         // This is run when the info.no button is pressed
     }
 },
-type = 'confirm'; // Can be 'confirm' or 'custom'. Custom allows you to add your own html easily.
+type = 'confirm'; // Can be 'prompt', 'confirm' or 'custom'. Custom allows you to add your own html easily.
 const myPopup = new Popup(type,info,events);
 // API
 myPopup.open(); // Opens the popup
