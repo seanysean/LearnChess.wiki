@@ -1,23 +1,23 @@
 ## General
 
-Blue: `#3893e8`  
-Green: `#4caf50`  
-Red: `#e84438`  
-Link hover: `#1d7bd3`  
+[Blue](https://www.color-hex.com/color/3893e8): `#3893e8`    
+[Green](https://www.color-hex.com/color/4caf50): `#4caf50`  
+[Red](https://www.color-hex.com/color/e84438): `#e84438`  
+[Link hover](https://www.color-hex.com/color/1d7bd3): `#1d7bd3`  
 
 ## Light theme
 
-Main background: `#eee`  
-`.block`: `#fff`
+[Main background](https://www.color-hex.com/color/eeeeee): `#eee`  
+[`.block`](https://www.color-hex.com/color/ffffff): `#fff`
 
 ### Material.css
 
-`.line`: `#58a3bf`
+[`.line`](https://www.color-hex.com/color/58a3bf): `#58a3bf`
 
 ## Dark theme
 
-Main background: `#333`  
-`.block`: `#444`
+[Main background](https://www.color-hex.com/color/333333): `#333`  
+[`.block`](https://www.color-hex.com/color/444444): `#444`
 
 ### Material.css
 
