@@ -1,4 +1,4 @@
-Learnchess, requires a modern browser. Learnchess should work without problems in the following browsers:
+Learnchess requires a modern browser. Learnchess should work without problems in the following browsers:
 
 - Chrome, 6 months or newer  
 - Firefox, 6 months or newer  
