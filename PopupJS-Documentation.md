@@ -4,7 +4,7 @@ const info = {
     text: '', // Description text
     yes: '', // Text for the yes button
     no: '', // Text for the no button
-    html: '' // HTML for the popup when type === 'confirm'
+    html: '' // HTML for the popup when type === 'custom'
 },
 events = {
     yes() {
