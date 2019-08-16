@@ -20,4 +20,8 @@ const myPopup = new Popup(type,info,events);
 myPopup.open(); // Opens the popup
 myPopup.close(); // Closes the popup
 myPopup.addClass(); // Add a class to the popup
+myPopup.input; // The input element for popups with type === 'prompt'
+myPopup.active = false; // Set to true when myPopup.open is ran and false when myPopup.close is run.
+myPopup.type // The type of the popup
+myPopyp.el // The popup HTML element
 ```
