@@ -1,12 +1,12 @@
 ```js
-const info = {
-    title: '', // Title of popup
-    text: '', // Description text
-    yes: '', // Text for the yes button
-    no: '', // Text for the no button
+const info = { // Required
+    title: '', // Title of popup (required if type != custom)
+    text: '', // Description text (optional)
+    yes: '', // Text for the yes button (required if type != custom)
+    no: '', // Text for the no button (required if type != custom)
     html: '' // HTML for the popup when type === 'custom'
 },
-events = {
+events = { // required if type != custom
     yes() {
         // This is run when the info.yes button is pressed
     },
@@ -14,7 +14,7 @@ events = {
         // This is run when the info.no button is pressed
     }
 },
-type = 'confirm'; // Can be 'prompt', 'confirm' or 'custom'. Custom allows you to add your own html easily.
+type = 'confirm'; // Can be 'prompt', 'confirm' or 'custom'.  Custom allows you to add your own html easily. (required)
 const myPopup = new Popup(type,info,events);
 // API
 myPopup.open(); // Opens the popup
