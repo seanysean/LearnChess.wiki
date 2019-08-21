@@ -1,0 +1,1 @@
+Coming soon? Remember to document how the member and puzzles/view folders are needed, and the config file.
