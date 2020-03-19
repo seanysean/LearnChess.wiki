@@ -18,7 +18,8 @@ type = 'confirm'; // Can be 'prompt', 'confirm' or 'custom'.  Custom allows you 
 const myPopup = new Popup(type,info,events);
 // API
 myPopup.open(); // Opens the popup
-myPopup.close(); // Closes the popup
+myPopup.close({closeOverlay:false}); // Closes the popup. Optional object argument for keeping the background overlay.
+                                     // Useful if you want popups one after the other.
 myPopup.addClass(); // Add a class to the popup
 myPopup.input; // The input element for popups with type === 'prompt'
 myPopup.active = false; // Set to true when myPopup.open is ran and false when myPopup.close is run.
