@@ -49,8 +49,6 @@ CREATE TABLE `users` (
   `permissions` varchar(2) COLLATE utf8_unicode_ci NOT NULL DEFAULT '00',
   `online` enum('0','1') COLLATE utf8_unicode_ci NOT NULL,
   `coordinates` tinyint(3) UNSIGNED NOT NULL,
-  `showcoords` enum('0','1') COLLATE utf8_unicode_ci NOT NULL DEFAULT '0',
-  `darktheme` enum('0','1') COLLATE utf8_unicode_ci NOT NULL DEFAULT '0',
   `rating` decimal(6,2) UNSIGNED NOT NULL DEFAULT '1500.00',
   `nextpuzzle` int(10) UNSIGNED NOT NULL DEFAULT '1',
   `updated_history` enum('0','1') COLLATE utf8_unicode_ci NOT NULL DEFAULT '0'
@@ -89,4 +87,6 @@ ALTER TABLE `users`
 ALTER TABLE `users` ADD `email` TINYTEXT NULL DEFAULT NULL AFTER `updated_history`;
 
 ALTER TABLE `users` CHANGE `permissions` `permissions` JSON NOT NULL DEFAULT '{\"edit_account\":false,\"puzzle_review\":false}}';
+
+ALTER TABLE `users` ADD `settings` JSON NOT NULL DEFAULT '{}' AFTER `email`;
 ```
