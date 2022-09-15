@@ -91,4 +91,6 @@ ALTER TABLE `users` CHANGE `permissions` `permissions` JSON NOT NULL DEFAULT '{\
 ALTER TABLE `users` ADD `settings` JSON NOT NULL DEFAULT '{}' AFTER `email`;
 
 ALTER TABLE `puzzles_to_review` ADD `explanation` TINYTEXT NOT NULL AFTER `author_id`;
+
+ALTER TABLE `puzzles_approved` ADD `explanation` TINYTEXT NOT NULL AFTER `author_id`;
 ```
