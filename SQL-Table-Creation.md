@@ -85,4 +85,6 @@ ALTER TABLE `puzzles_to_review`
 
 ALTER TABLE `users`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1;
+
+ALTER TABLE `users` ADD `email` TINYTEXT NULL DEFAULT NULL AFTER `updated_history`;
 ```
