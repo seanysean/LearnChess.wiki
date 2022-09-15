@@ -87,4 +87,6 @@ ALTER TABLE `users`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1;
 
 ALTER TABLE `users` ADD `email` TINYTEXT NULL DEFAULT NULL AFTER `updated_history`;
+
+ALTER TABLE `users` CHANGE `permissions` `permissions` JSON NOT NULL DEFAULT '{\"edit_account\":false,\"puzzle_review\":false}}';
 ```
