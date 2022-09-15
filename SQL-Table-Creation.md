@@ -89,4 +89,6 @@ ALTER TABLE `users` ADD `email` TINYTEXT NULL DEFAULT NULL AFTER `updated_histor
 ALTER TABLE `users` CHANGE `permissions` `permissions` JSON NOT NULL DEFAULT '{\"edit_account\":false,\"puzzle_review\":false}}';
 
 ALTER TABLE `users` ADD `settings` JSON NOT NULL DEFAULT '{}' AFTER `email`;
+
+ALTER TABLE `puzzles_to_review` ADD `explanation` TINYTEXT NOT NULL AFTER `author_id`;
 ```
