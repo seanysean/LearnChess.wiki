@@ -1,5 +1,5 @@
 <!--Coming soon? Remember to document how the member and puzzles/view folders are needed, and the config file.-->
-Setting up this project is a bit of a nightmare so hopefully this helps. I won't help set up the server and MySql database, see if you can use XAMPP or MAMP if you need help like I do.
+Setting up this project is a bit of a nightmare so hopefully this helps. If you are having trouble setting up the server and MySql database, see if you can use XAMPP or MAMP.
 Once you have the project downloaded you will need to create two folders: `public_html/member/` & `public_html/puzzles/view`.
 You will then need to navigate to `include/config.php` and set some variables:
 ```php
